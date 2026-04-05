@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suyash Indalkar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+<body>
+
+<!-- HEADER -->
+<header id="header">
+    <h2 class="logo">Suyash Indalkar</h2>
+    <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+
+        <div class="hero-badge">
+            <span class="dot"></span>
+            Available for opportunities
+        </div>
+
+        <h1>Hi, I'm <span class="highlight">Suyash</span> 👋</h1>
+
+        <p class="role">Java Backend Developer</p>
+
+        <p class="description">
+            I build scalable backend systems using Java, Spring Boot, and REST APIs.
+            Experienced in financial applications including prepaid, forex, and payment systems.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <div class="section-label">About Me</div>
+    <h2>Who I Am</h2>
+
+    <div class="about-container">
+
+        <div class="about-box full reveal">
+            <h3>Background</h3>
+            <p>
+                I am a Java Backend Developer with around 2 years of experience in financial and payment 
+                systems. Currently working at Yalamanchili – Payments and Cards, I focus on building 
+                scalable backend applications using Java, Spring Boot, REST APIs, and schedulers. 
+                I have worked on prepaid, forex, and gift card systems while handling development, 
+                testing, and production support.
+            </p>
+        </div>
+
+        <div class="about-box reveal">
+            <h3>Experience</h3>
+            <p><strong>Java Backend Developer</strong></p>
+            <p>Yalamanchili – Payments and Cards</p>
+            <p>~2 Years</p>
+        </div>
+
+        <div class="about-box reveal">
+            <h3>Education</h3>
+            <p><strong>B.E Computer Engineering</strong></p>
+            <p>CGPA: 8.55</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+    <div class="section-label">Work</div>
+    <h2>Professional Experience & Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="card reveal">
+            <h3><span class="company">ICICI Bank</span> – Prepaid Card System</h3>
+            <p>
+                Worked on backend development for prepaid card services by designing REST APIs and 
+                implementing servlets to manage card lifecycle operations such as creation, activation, 
+                and transactions. Built an internal API testing tool similar to Postman to streamline 
+                development and debugging. Also improved code quality by resolving SonarQube issues 
+                and enhancing validation and error handling mechanisms.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <h3><span class="company">Bandhan Bank</span> – Gift Card Platform</h3>
+            <p>
+                Developed backend APIs for gift card processing, including issuance and transaction 
+                workflows. Implemented a scheduler to automate document uploads and background tasks. 
+                Focused on improving system performance, handling validations, and maintaining clean 
+                and optimized code by addressing SonarQube issues.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <h3><span class="company">RBL Bank</span> – Forex Card System</h3>
+            <p>
+                Built backend services and servlets for forex card operations, including transaction 
+                handling and scheduler-based background processing. Worked on currency-related logic, 
+                validations, and ensured accurate and secure handling of financial data across systems.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <h3><span class="company">ONDC</span> – API Integration</h3>
+            <p>
+                Developed APIs based on ONDC requirements by understanding client needs and translating 
+                them into technical solutions. Involved in end-to-end API lifecycle including development, 
+                integration, and testing. Ensured smooth communication between systems and reliable data flow.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <h3><span class="company">Multi-Client System</span> – Email & SMS Poller</h3>
+            <p>
+                Designed and implemented a scheduler-based notification system to send SMS and email 
+                updates for multiple clients. Enabled dynamic configurations, automated data processing, 
+                and ensured scalability to support multiple client environments efficiently.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <div class="section-label">Get In Touch</div>
+    <h2>Contact Me</h2>
+
+    <div class="contact-wrapper">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-info">
+
+            <p><span>📞</span>
+                <a href="tel:+918928673134">+91 8928673134</a>
+            </p>
+
+            <p><span>💬</span>
+                <a href="https://wa.me/918928673134" target="_blank">Chat on WhatsApp</a>
+            </p>
+
+            <p><span>✉️</span>
+                <a href="mailto:suyashindalkar42@gmail.com">suyashindalkar42@gmail.com</a>
+            </p>
+
+            <p><span>🔗</span>
+                <a href="https://www.linkedin.com/in/suyash-indalkar-193078210/" target="_blank">LinkedIn Profile</a>
+            </p>
+
+            <p><span>💻</span>
+                <a href="https://github.com/suyash4515" target="_blank">GitHub Profile</a>
+            </p>
+
+        </div>
+
+        <!-- RIGHT SIDE (FORM) -->
+        <div class="contact-form">
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="tel" name="phone" placeholder="Your Phone Number">
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Suyash Indalkar — Built with ☕ & Java</p>
+</footer>
+
+<!-- SCROLL REVEAL + STICKY HEADER JS -->
+<script>
+    // Sticky header
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+        header.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1 });
+
+    reveals.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
